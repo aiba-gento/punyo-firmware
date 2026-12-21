@@ -1,0 +1,22 @@
+# CMake
+build/
+**/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+.cache
+
+# Build artifacts
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.d
+
+# OS
+.DS_Store
+Thumbs.db
